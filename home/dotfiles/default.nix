@@ -10,8 +10,6 @@ let
   # If the dotfilesPath directory is adjusted, then this will fail (and the symlinks will not point to anything)
   dotfilesPath = "${config.home.homeDirectory}/NixOS/home/dotfiles";
 
-  doomPath = "${dotfilesPath}/doom/";
-
   glidePath = "${dotfilesPath}/glide/";
 
   niriPath = "${dotfilesPath}/niri/";
@@ -26,8 +24,6 @@ let
 
 in
 {
-
-  xdg.configFile."doom".source = config.lib.file.mkOutOfStoreSymlink doomPath;
 
   xdg.configFile."glide".source = config.lib.file.mkOutOfStoreSymlink glidePath;
 
