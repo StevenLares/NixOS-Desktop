@@ -10,6 +10,7 @@
     ./utilities
 
     ./audio.nix
+    ./appimage.nix
     ./flatpak.nix
     ./i18n.nix
     ./kde.nix
