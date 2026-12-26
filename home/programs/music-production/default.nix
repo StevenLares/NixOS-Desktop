@@ -1,8 +1,9 @@
 { ... }: {
 
   imports = [
+    ./reaper
+
     ./plugins.nix
-    ./reaper.nix
   ];
 
 }
