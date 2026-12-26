@@ -2,8 +2,6 @@
 
   programs.reaper = {
     theme = {
-      active = "Reapertips Theme.ReaperThemeZip";
-      colorThemes = [ ];
 
       #TODO: Replace pkgs.system with alternative
       packages = [
