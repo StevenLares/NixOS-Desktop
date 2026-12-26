@@ -11,6 +11,7 @@
 
     nix-flatpak.url = "github:gmodena/nix-flatpak/?ref=v0.8.0";
 
+    reaper-flake.url = "github:9Prestidigitator/reaper-flake";
   };
 
   outputs =
@@ -18,6 +19,7 @@
       nixpkgs,
       home-manager,
       nix-flatpak,
+      reaper-flake,
       ...
     }:
     let
@@ -70,7 +72,10 @@
                   self-hosted-ports
                   syncthing-paths
                   username
+
+                  # See ./home/default.nix for home module imports
                   nix-flatpak
+                  reaper-flake
                   ;
               };
               home-manager.users.${username} = import ./home;

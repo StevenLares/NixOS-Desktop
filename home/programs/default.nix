@@ -1,4 +1,4 @@
-{ nix-flatpak, ... }: {
+{ nix-flatpak, reaper-flake, ... }: {
   imports = [
     ./browsers
     ./communication
@@ -13,6 +13,9 @@
     ./keepassxc.nix
     ./obsidian.nix
   ]
-  ++ [ nix-flatpak.homeManagerModules.nix-flatpak ];
+  ++ [
+    nix-flatpak.homeManagerModules.nix-flatpak
+    reaper-flake.homeModules.reaper
+  ];
 
 }
