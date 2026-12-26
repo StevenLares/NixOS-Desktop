@@ -11,7 +11,7 @@
 
     nix-flatpak.url = "github:gmodena/nix-flatpak/?ref=v0.8.0";
 
-    reaper-flake.url = "github:9Prestidigitator/reaper-flake";
+    reaper-flake.url = "github:9Prestidigitator/reaper-flake/47ccb1f";
   };
 
   outputs =

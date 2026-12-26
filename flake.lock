@@ -124,6 +124,7 @@
       },
       "original": {
         "owner": "9Prestidigitator",
+        "ref": "47ccb1f",
         "repo": "reaper-flake",
         "type": "github"
       }
