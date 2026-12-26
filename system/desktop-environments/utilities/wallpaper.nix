@@ -2,6 +2,8 @@
 
   environment.systemPackages = with pkgs; [
     awww
-    waypaper
+
+    #TODO: seems to have an issue
+    # waypaper
   ];
 }

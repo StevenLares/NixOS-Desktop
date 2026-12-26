@@ -1,5 +1,6 @@
 { ... }: {
 
-  programs.niri.enable = true;
+  # TODO: figure this out later
+  # programs.niri.enable = true;
 
 }

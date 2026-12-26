@@ -1,6 +1,7 @@
 { ... }:
 {
   # Enable sound with pipewire.
+  #TODO: seems pipewire jack is deprecated
   services.pulseaudio.enable = false;
   security.rtkit.enable = true;
   services.pipewire = {
