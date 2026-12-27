@@ -26,8 +26,6 @@
       };
     };
 
-    # TODO: Will remove specific folders. Will use dashboards instead
-
     # Per Syncthing, these ID's are not secrets and can even be arbitrarly set, as long as they match on both sides (between trusted devices).
     # Thus, anything with a hashed ID is a Syncthing folder I created way before Nix.
     settings.folders = {
