@@ -1,4 +1,9 @@
-{ central-server_ip, syncthing-paths, ... }:
+{
+  host,
+  central-server_ip,
+  syncthing-paths,
+  ...
+}:
 {
   # I want to run this in userspace
 
