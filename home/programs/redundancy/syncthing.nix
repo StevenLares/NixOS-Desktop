@@ -28,24 +28,28 @@
     # Thus, anything with a hashed ID is a Syncthing folder I created way before Nix.
     settings.folders = {
 
-      cryfs = {
+      # It seems that to add a new folder, you need to imperatively add it on one device first (through GUI).
+      # Then, add the rest of the details here
+      # This is because of missing syncthing folder
+
+      encrypted-filesystems = {
         enable = true;
         id = "96ovd-cbmfr";
         type = "sendreceive";
-        path = syncthing-paths.cryfs;
-        label = "CryFs";
+        path = syncthing-paths.base + "/Encrypted Filesystems"; # TODO: clean this up
+        label = "Encrypted Filesystems";
         devices = [ central-server_ip ];
         # versioning
         # ignorePatterns
 
       };
 
-      keepassxc = {
+      password-management = {
         enable = true;
         id = "vzmsp-xdubz";
         type = "sendreceive";
-        path = syncthing-paths.keepassxc;
-        label = "KeepassXC";
+        path = syncthing-paths.base + "/Password Management"; # TODO: clean this up
+        label = "Password Management";
         devices = [ central-server_ip ];
         versioning = {
           type = "simple";
@@ -72,12 +76,12 @@
 
       };
 
-      obsidian = {
+      personal-knowledge-management = {
         enable = true;
         id = "scvsr-gkybr";
         type = "sendreceive";
-        path = syncthing-paths.obsidian;
-        label = "Obsidian";
+        path = syncthing-paths.base + "/Personal Knowledge Management"; # TODO: clean this up
+        label = "Personal Knowledge Management";
         devices = [ central-server_ip ];
         versioning = {
           type = "simple";
