@@ -40,19 +40,6 @@
 
       };
 
-      gocryptfs = {
-
-        enable = true;
-        id = "att2y-zysng";
-        type = "sendreceive";
-        path = syncthing-paths.gocryptfs;
-        label = "GoCryptFs";
-        devices = [ central-server_ip ];
-        # versioning
-        # ignorePatterns
-
-      };
-
       keepassxc = {
         enable = true;
         id = "vzmsp-xdubz";
