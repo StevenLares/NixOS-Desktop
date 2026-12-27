@@ -1,6 +1,5 @@
 { syncthing-paths, central-server_ip, ... }:
 {
-
   # Seemingly more settings in the home-manager version, and also I want to run this in userspace
 
   services.syncthing = {
@@ -14,6 +13,7 @@
       urAccepted = -1;
     };
 
+    #TODO: will remove this
     # Per Syncthing, these ID's are not secrets.
     settings.devices = {
       nuc-home-server = {
@@ -22,7 +22,7 @@
       };
     };
 
-    # TODO: might add secret injection here after all
+    # TODO: Will remove specific folders. Will use dashboards instead
 
     # Per Syncthing, these ID's are not secrets and can even be arbitrarly set, as long as they match on both sides (between trusted devices).
     # Thus, anything with a hashed ID is a Syncthing folder I created way before Nix.
