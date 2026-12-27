@@ -17,8 +17,6 @@
     ./printing.nix
     ./users.nix
 
-    # TODO: Comment this out when you are done testing virtualization stuff
-    ./virtualization.nix
   ];
 
 }
