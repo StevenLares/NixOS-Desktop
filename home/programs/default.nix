@@ -1,4 +1,4 @@
-{ nix-flatpak, reaper-flake, ... }: {
+{ nix-flatpak, ... }: {
   imports = [
     ./browsers
     ./communication
@@ -15,7 +15,6 @@
   ]
   ++ [
     nix-flatpak.homeManagerModules.nix-flatpak
-    reaper-flake.homeModules.reaper
   ];
 
 }

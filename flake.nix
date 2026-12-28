@@ -18,7 +18,6 @@
       nixpkgs,
       home-manager,
       nix-flatpak,
-      reaper-flake,
       ...
     }:
     let
@@ -74,7 +73,6 @@
 
                   # See ./home/default.nix for home module imports
                   nix-flatpak
-                  reaper-flake
                   ;
               };
               home-manager.users.${username} = import ./home;
