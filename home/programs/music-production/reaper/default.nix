@@ -1,10 +1,11 @@
 { ... }: {
 
   imports = [
+    ./actions.nix
     ./extensions.nix
-    ./theme.nix
     ./layout.nix
     ./menus.nix
+    ./theme.nix
   ];
 
   programs.reaper = {

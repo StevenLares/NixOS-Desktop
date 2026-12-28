@@ -1,5 +1,5 @@
 { ... }: {
-  layout = {
+  programs.reaper.preferences.layout = {
     mainWindow = {
       position = {
         x = 0;
