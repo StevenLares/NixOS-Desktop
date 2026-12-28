@@ -7,14 +7,11 @@
     # Not free, so go to the website to download license file and add it to program
     reaper
     reaper-sws-extension
-    reaper-reapack-extension
+
+    #TODO: reaimgui
+    #TODO: jsReaScriptAPI
+    #TODO: other packages
   ];
-
-  # The below adds Reapack and SWS extensions to Reaper
-
-  # Found it on Reddit
-  home.file.".config/REAPER/UserPlugins/reaper_reapack-x86_64.so".source =
-    "${pkgs.reaper-reapack-extension}/UserPlugins/reaper_reapack-x86_64.so";
 
   # Had to run this command to find it. I expect other plugins to behave the same way:
   # find "$(nix eval --raw nixpkgs#reaper-sws-extension.outPath)" -type f
