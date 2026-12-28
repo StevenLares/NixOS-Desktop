@@ -2,6 +2,7 @@
   imports = [
     ./browsers
     ./communication
+    ./editors
     ./gaming
     ./music-production
     ./office
