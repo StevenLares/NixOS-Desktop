@@ -11,6 +11,7 @@
 
     ./flatpak.nix
     ./gelly.nix
+    ./git.nix
     ./keepassxc.nix
     ./obsidian.nix
   ]
