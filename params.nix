@@ -1,10 +1,8 @@
 {
 
   #TODO: remove '_' to be consistent (use grep)
-  server-ips = {
-    central-server_ip = "nuc-home-server";
-    dietpi-server_ip = "192.168.0.152";
-  };
+  central-server_ip = "nuc-home-server";
+  dietpi-server_ip = "192.168.0.152";
 
   #TODO: what should be available (non-destructively) on $HOME?
 
