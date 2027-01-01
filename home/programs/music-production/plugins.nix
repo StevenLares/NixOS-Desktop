@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ private-renoise, pkgs, ... }:
 let
   linkFiles =
     linkDir: targetDir: filenames:
@@ -24,6 +24,8 @@ in
 
     # Adds many high quality reverb algorithms
     dragonfly-reverb
+
+    # private-renoise.packages.x86_64-linux.redux
 
   ];
 
@@ -61,6 +63,9 @@ in
     ]
     // linkFiles ".clap" "${pkgs.lsp-plugins}/lib/clap" [
       "lsp-plugins.clap"
+      # ]
+      # // linkFiles ".vst3" "${private-renoise.packages.x86_64-linux.redux}/lib/vst3" [
+      #   "renoise_redux.vst3"
     ];
 
   #TODO: add desktop entry disabling lsp-plugins, annoying to see it in dmenu / krunner

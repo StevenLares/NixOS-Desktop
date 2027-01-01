@@ -11,7 +11,10 @@
 
     nix-flatpak.url = "github:gmodena/nix-flatpak/?ref=v0.8.0";
 
-    private-renoise.url = "git+ssh://git@github.com/StevenLares/private-renoise.git?ref=main&lfs=1";
+    private-renoise = {
+      url = "git+ssh://git@github.com/StevenLares/private-renoise.git?ref=main&lfs=1";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
 
   };
 
