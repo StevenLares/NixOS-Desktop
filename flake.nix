@@ -30,8 +30,6 @@
       inherit (import ./global/central-server_ip.nix) central-server_ip;
       inherit (import ./global/dietpi-server_ip.nix) dietpi-server_ip;
 
-      devices = import ./global/devices.nix;
-
       # Used by server and client
       self-hosted-ports = import ./global/self-hosted-ports.nix;
 
@@ -49,7 +47,6 @@
               host
               central-server_ip
               dietpi-server_ip
-              devices
               self-hosted-ports
               syncthing-paths
               username
@@ -72,7 +69,6 @@
                   host
                   central-server_ip
                   dietpi-server_ip
-                  devices
                   self-hosted-ports
                   syncthing-paths
                   username
