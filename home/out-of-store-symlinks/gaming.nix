@@ -1,4 +1,4 @@
-{ config, syncthing-paths, ... }:
+{ config, params, ... }:
 {
   #TODO: Actually add the linking function
 

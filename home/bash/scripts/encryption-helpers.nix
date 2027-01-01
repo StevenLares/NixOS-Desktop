@@ -1,7 +1,7 @@
-{ syncthing-paths, ... }:
+{ params, ... }:
 
 let
-  cryfs = syncthing-paths.cryfs;
+  syncthing-paths = params.syncthing-paths;
   gocryptfs = syncthing-paths.gocryptfs;
 in
 {

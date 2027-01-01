@@ -25,7 +25,7 @@
 
   };
 
-  synthing-paths = rec {
+  syncthing-paths = rec {
     base = "~/Synced";
     cryfs = base + "/CryFs";
     gocryptfs = base + "/GoCryptFs";

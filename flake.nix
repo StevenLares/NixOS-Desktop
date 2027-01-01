@@ -27,17 +27,7 @@
       ...
     }:
     let
-      inherit (import ./global/central-server_ip.nix) central-server_ip;
-      inherit (import ./global/dietpi-server_ip.nix) dietpi-server_ip;
-
-      # Used by server and client
-      self-hosted-ports = import ./global/self-hosted-ports.nix;
-
-      # Used across multiple modules, since syncing this across clients is central to my workflow
-      syncthing-paths = import ./global/syncthing-paths.nix;
-
-      # Single user system on all devices
-      inherit (import ./global/username.nix) username;
+      params = import ./params.nix;
 
       mkHost =
         host:
@@ -45,11 +35,7 @@
           specialArgs = {
             inherit
               host
-              central-server_ip
-              dietpi-server_ip
-              self-hosted-ports
-              syncthing-paths
-              username
+              params
               ;
           };
 
@@ -67,18 +53,14 @@
               home-manager.extraSpecialArgs = {
                 inherit
                   host
-                  central-server_ip
-                  dietpi-server_ip
-                  self-hosted-ports
-                  syncthing-paths
-                  username
+                  params
 
                   # See ./home/default.nix for home module imports
                   nix-flatpak
                   private-renoise
                   ;
               };
-              home-manager.users.${username} = import ./home;
+              home-manager.users.${params.username} = import ./home;
             }
 
           ];

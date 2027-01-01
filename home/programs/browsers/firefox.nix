@@ -1,12 +1,13 @@
 {
   lib,
-  central-server_ip,
-  dietpi-server_ip,
-  self-hosted-ports,
+  params,
   ...
 }:
 
 let
+  central-server_ip = params.central-server_ip;
+  dietpi-server_ip = params.dietpi-server_ip;
+  self-hosted-ports = params.self-hosted-ports;
 
   # This is placed here as it is reused in http allow list
   # Note that the function was removed; it seemed to give very little gain tbh

@@ -1,4 +1,4 @@
-{ config, syncthing-paths, ... }:
+{ config, params, ... }:
 {
   #TODO: See Recovery files for help
 

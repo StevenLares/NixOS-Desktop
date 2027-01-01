@@ -1,5 +1,7 @@
-{ username, ... }:
-
+{ params, ... }:
+let
+  username = params.username;
+in
 {
 
   imports = [

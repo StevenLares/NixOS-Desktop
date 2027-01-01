@@ -1,13 +1,14 @@
 {
-  self-hosted-ports,
-  username,
-  central-server_ip,
-  dietpi-server_ip,
+  params,
   ...
 }:
 let
-  syncthing-forwarded_port = self-hosted-ports.syncthing-forwarded_port;
-  syncthing-server_port = self-hosted-ports.syncthing-server_port;
+  central-server_ip = params.central-server_ip;
+  dietpi-server_ip = params.dietpi-server_ip;
+  username = params.username;
+
+  syncthing-forwarded_port = params.self-hosted-ports.syncthing-forwarded_port;
+  syncthing-server_port = params.self-hosted-ports.syncthing-server_port;
 
   local_media_mount = "/home/${username}/Mount/SSHFS/Media";
   remote_media_src = "${username}@${central-server_ip}.local:/home/${username}/Media";
