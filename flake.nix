@@ -11,6 +11,8 @@
 
     nix-flatpak.url = "github:gmodena/nix-flatpak/?ref=v0.8.0";
 
+    private-renoise.url = "git+ssh://git@github.com/StevenLares/private-renoise.git?ref=main&lfs=1";
+
   };
 
   outputs =
@@ -18,6 +20,7 @@
       nixpkgs,
       home-manager,
       nix-flatpak,
+      private-renoise,
       ...
     }:
     let
@@ -73,6 +76,7 @@
 
                   # See ./home/default.nix for home module imports
                   nix-flatpak
+                  private-renoise
                   ;
               };
               home-manager.users.${username} = import ./home;
