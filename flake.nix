@@ -16,6 +16,11 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    eqonomize-flake = {
+      url = "github:StevenLares/eqonomize-flake";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
   };
 
   outputs =
@@ -24,6 +29,7 @@
       home-manager,
       nix-flatpak,
       private-renoise,
+      eqonomize-flake,
       ...
     }:
     let
