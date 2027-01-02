@@ -22,10 +22,6 @@ let
       name = "Fresh RSS";
     }
     {
-      url = "http://${central-server_ip}.local:${self-hosted-ports.full-text-rss_port}";
-      name = "Full Text RSS";
-    }
-    {
       url = "http://${central-server_ip}.local:${self-hosted-ports.jellyfin_port}";
       name = "Jellyfin";
     }
@@ -40,10 +36,6 @@ let
     {
       url = "http://${central-server_ip}.local:${self-hosted-ports.navidrome_port}";
       name = "Navidrome";
-    }
-    {
-      url = "http://${central-server_ip}.local:${self-hosted-ports.rss-bridge_port}";
-      name = "RSS-Bridge";
     }
     {
       url = "localhost:${self-hosted-ports.syncthing-client_port}";
