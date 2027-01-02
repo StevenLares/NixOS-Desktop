@@ -7,7 +7,6 @@
     ./music-production
     ./office
     ./redundancy
-    ./vpn
 
     ./flatpak.nix
     ./gelly.nix
