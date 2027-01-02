@@ -64,6 +64,7 @@
                   # See ./home/default.nix for home module imports
                   nix-flatpak
                   private-renoise
+                  eqonomize-flake
                   ;
               };
               home-manager.users.${params.username} = import ./home;
