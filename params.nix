@@ -1,4 +1,5 @@
 {
+  #TODO: Move most of this to private flake. Private, not secret
 
   #TODO: remove '_' to be consistent (use grep)
   central-server_ip = "nuc-home-server";
