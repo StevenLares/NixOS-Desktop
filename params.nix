@@ -24,7 +24,6 @@
 
   syncthing-paths = rec {
     base = "~/Synced";
-    cryfs = base + "/CryFs";
     gocryptfs = base + "/GoCryptFs";
     keepassxc = base + "/KeepassXC";
     music-production = base + "/Music Production";
