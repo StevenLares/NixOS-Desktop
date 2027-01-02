@@ -50,7 +50,7 @@ let
       name = "Syncthing (self)";
     }
     {
-      url = "http://${central-server_ip}.local:${self-hosted-ports.syncthing-forwarded_port}";
+      url = "localhost:${self-hosted-ports.syncthing-forwarded_port}";
       name = "Syncthing (forward from server)";
     }
     {
